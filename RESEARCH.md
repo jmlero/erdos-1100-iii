@@ -109,3 +109,7 @@ Minor objections and how they were resolved:
 Published as a partial result: new finite bounds g(11) ≥ 255, g(12) ≥ 406, g(13) ≥ 635, an independent automaton check, and two refuted routes. Part (iii) remains open between 1.63826 and 1.84546.
 
 Next concrete step: let ties be decided across neighbouring blocks (a wider automaton state), or search z beyond signed powers of two, to try to beat β.
+
+## Submission attempt (27 Dec 2026)
+
+The erdosproblemaday.com/submit form was filled in (problem 1100, partial result, repo link, summary, AI disclosure, name, email, consent to publish). Sending it was refused with "We're over the daily intake cap". Nothing was submitted. Retry the form on another day.
